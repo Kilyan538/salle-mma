@@ -1,0 +1,49 @@
+ul {
+  background-color: aliceblue;
+  padding: 10px;
+  width: 30%;
+}
+div {
+  display: flex;
+  align-items: center;
+}
+main {
+  display: flex;
+  unicode-bidi: isolate;
+  justify-content: center;
+}
+
+h1 {
+  
+  text-shadow: 5px 5px red;
+  font-family: "Anton", sans-serif;
+  font-size: 55px;
+  font-style: italic;
+  font-weight: 900;
+  text-transform: uppercase;
+  display: flex;
+  unicode-bidi: isolate;
+  justify-content: center;
+  transition: all 1s ease-in-out;
+}
+
+h1:hover{
+    text-shadow: 5px 5px rgb(0, 60, 255);
+    transform: rotateY(1deg);
+    transform: scale3d();
+}
+div{
+    perspective: 100px;
+}
+
+
+th {
+  padding: 20px;
+  border: solid 1px black;
+}
+
+
+td {
+  padding: 20px;
+  border: solid 1px black;
+}

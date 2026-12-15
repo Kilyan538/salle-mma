@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <link rel="stylesheet" href="assets/css/contact.css" />
+  </head>
+
+  <body>
+    <h1>contact</h1>
+    <a href="mailto: exemple@gmail.com">nous contacter par mail</a>
+    <form>
+      <div>
+        <label for="nom">Votre nom :</label>
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          placeholder="Ex: Dupont"
+          required
+        />
+      </div>
+      <div>
+        <label for="prenom">Votre prenom :</label>
+        <input
+          type="text"
+          id="prenom"
+          name="prenom"
+          placeholder="Ex: morreti"
+          required
+        />
+      </div>
+      <div>
+        <label for="date_naissance">birthday</label>
+        <input type="date" />
+      </div>
+      <div>
+        <label for="adresse">votre adresse</label
+        ><textarea
+          name="adresse"
+          placeholder="exemple: 10 rue de evry"
+        ></textarea>
+      </div>
+
+      <div>
+        <label for="genre">votre genre </label>
+        <select name="pets" id="pet-select">
+          <option value="homme">--homme--</option>
+          <option value="femme">femme</option>
+          <option value="non binaire">non binaire</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>liste d'athlete préféré&nbsp;:</legend>
+
+        <div class="chekbox">
+          <input type="checkbox" id="scales" name="scales" checked />
+          <label for="scales">Salahdine Parnasse</label>
+        </div>
+        <div>
+          <input type="checkbox" id="jon jones" name="jon jones" />
+          <label for="jon jones">Jon Jones</label>
+        </div>
+        <div>
+          <input type="checkbox" id="Jon Jones" name="jon jones" />
+          <label for="jon jones">Ciril Gane</label>
+        </div>
+        <div>
+          <input type="checkbox" id="Jon Jones" name="jon jones" />
+          <label for="jon jones">Francis Ngannou</label>
+        </div>
+        <div>
+          <input type="checkbox" id="Jon Jones" name="jon jones" />
+          <label for="jon jones">Benoit Saint Denis</label>
+        </div>
+      </fieldset>
+      <button type="submit">Envoyer</button>
+    </form>
+  </body>
+</html>
