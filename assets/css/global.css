@@ -1,0 +1,141 @@
+/* ==========================================================
+   RESET CSS — Atch Academy
+   Remet tous les navigateurs à zéro pour partir d'une base propre.
+   À charger AVANT style.css.
+   ========================================================== */
+
+/* 1. Les tailles incluent le padding et la bordure */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Supprime les marges par défaut */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Défilement fluide vers les ancres (#tarifs, #essai…) */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 4. Base du body */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 5. Images et médias : jamais plus larges que leur conteneur */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 6. Les champs de formulaire et boutons héritent de la police */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* 7. Boutons sans style navigateur */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* 8. Les longs mots ne débordent pas */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Titres : même taille et graisse que le texte (tu les styles toi-même) */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+/* 10. Listes sans puces ni retrait */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 11. Liens sans soulignement, couleur héritée */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 12. <address> n'est plus en italique */
+address {
+  font-style: normal;
+}
+
+/* 13. Tableaux propres */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 14. Contour visible seulement au clavier (accessibilité) */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* 15. Respecte l'attribut hidden */
+[hidden] {
+  display: none !important;
+}
+
+/* barre des liens */
+.active{
+ height: 3px; 
+ width: 60%;
+ background-color: red;
+
+}
+.link_active{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

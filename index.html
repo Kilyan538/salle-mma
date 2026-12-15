@@ -3,38 +3,475 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>mma</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Atch Academy — Salle de MMA à Paris 11e</title>
+    <meta
+      name="description"
+      content="Atch Academy : MMA, grappling, boxe anglaise, muay thaï, lutte et cours enfants à Paris 11e. Ton premier cours est offert."
+    />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <link rel="stylesheet" href="assets/css/index.css" />
   </head>
+  <body class="page page--home">
+    <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+    <header class="header">
+      <div class="header__inner container">
+        <a href="index.html" class="logo" aria-label="Atch Academy — Accueil">
+          <div class="img__container">
+            <img src="assets/img/logo.png" alt="" class="logo__icon" />
+          </div>
+          <span class="logo__text">
+            <span class="logo__name">Atch</span>
+            <span class="logo__sub">ACADEMY</span>
+          </span>
+        </a>
 
-  <body>
-    <header>
-      <div>
-        <img src="/salah/images.jpg" />
-        <p>atch academy</p>
+        <nav class="nav" aria-label="Navigation principale">
+          <ul class="nav__list">
+            <li class="nav__item link_active">
+              <a
+                href="index.html"
+                class="nav__link nav__link--active"
+                aria-current="page"
+                >Accueil</a
+              >
+              <div class="active"></div>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#disciplines" class="nav__link">Disciplines</a>
+            </li>
+            <li class="nav__item">
+              <a href="planning.html" class="nav__link">Planning</a>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#tarifs" class="nav__link">Tarifs</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+
+        <a href="#essai" class="btn btn--primary header__cta">Essai gratuit</a>
+
+        <button
+          hidden
+          class="header__burger"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
       </div>
-      <ul>
-        <li><a href="planing.html">planing</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="FAQ.html">FAQ</a></li>
-      </ul>
     </header>
-    <main>
-      <article class="card">
-        <h1>ATCH ACADEMY</h1>
 
-        <p class="description">
-          Cette academy a etais crée en 2005 est fait partie des meilleurs en
-          France
-        </p>
-      </article>
-      <!-- <h1>Hello world !</h1>
-        <img src="/assets/images.jpg" alt="">
-        <p class="premier">Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
-             Magni exercitationem asperiores doloribus et impedit libero,
-            repudiandae dolorum architecto mollitia ipsum illum maxime! 
-            Maxime voluptate aut veniam ex. Minima, quae! Officiis!</p> -->
-      <carte> </carte>
+    <main class="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__inner container">
+          <div class="hero__content">
+            <p class="eyebrow">Salle de MMA · Paris 11e</p>
+            <h1 class="hero__title">
+              <span class="hero__title-line">Forge ton mental.</span>
+              <span class="hero__title-line hero__title-line--accent"
+                >Domine la cage.</span
+              >
+            </h1>
+            <p class="hero__text">
+              Débutant ou compétiteur, Atch Academy t'entraîne en MMA,
+              grappling, boxe et muay thaï avec des coachs diplômés. Ton premier
+              cours est offert.
+            </p>
+            <div class="hero__actions">
+              <a href="#essai" class="btn btn--primary"
+                >Réserver mon essai gratuit
+                <span class="btn__arrow" aria-hidden="true">→</span></a
+              >
+              <a href="planning.html" class="btn btn--outline"
+                >Voir le planning
+                <span class="btn__arrow" aria-hidden="true">→</span></a
+              >
+            </div>
+
+            <ul class="stats">
+              <li class="stats__item">
+                <span class="stats__number">6</span
+                ><span class="stats__label">disciplines</span>
+              </li>
+              <li class="stats__item">
+                <span class="stats__number">40+</span
+                ><span class="stats__label">cours / semaine</span>
+              </li>
+              <li class="stats__item">
+                <span class="stats__number">12</span
+                ><span class="stats__label">coachs diplômés</span>
+              </li>
+              <li class="stats__item">
+                <span class="stats__number">6 ans</span
+                ><span class="stats__label">âge minimum</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__visual">
+            <!-- Remplace par une vraie photo de la salle -->
+            <img src="logo.svg" alt="" class="hero__visual-logo" />
+            <div class="hero__next">
+              <p class="hero__next-label">Prochain cours · 18:30</p>
+              <p class="hero__next-name">MMA tous niveaux — Coach Karim</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BANDEAU DISCIPLINES ============ -->
+      <div class="marquee" aria-hidden="true">
+        <ul class="marquee__list">
+          <li class="marquee__item">MMA</li>
+          <li class="marquee__item">Grappling</li>
+          <li class="marquee__item">Boxe anglaise</li>
+          <li class="marquee__item">Muay Thaï</li>
+          <li class="marquee__item">Lutte</li>
+          <li class="marquee__item">Kids</li>
+        </ul>
+      </div>
+
+      <!-- ============ DISCIPLINES ============ -->
+      <section class="section disciplines" id="disciplines">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__titles">
+              <p class="eyebrow">Nos disciplines</p>
+              <h2 class="section__title">Choisis ton combat</h2>
+              <p class="section__text">
+                Six disciplines encadrées par des coachs diplômés d'État, du
+                loisir à la compétition.
+              </p>
+            </div>
+            <a href="planning.html" class="btn btn--outline"
+              >Voir le planning
+              <span class="btn__arrow" aria-hidden="true">→</span></a
+            >
+          </div>
+
+          <ul class="disciplines__grid">
+            <li class="card-discipline card-discipline--mma">
+              <span class="card-discipline__number">01</span>
+              <h3 class="card-discipline__title">MMA</h3>
+              <p class="card-discipline__text">
+                Le combat complet : pieds-poings, lutte et sol. Technique,
+                cardio et stratégie dans la cage.
+              </p>
+              <span class="tag">Tous niveaux</span>
+            </li>
+            <li class="card-discipline card-discipline--grappling">
+              <span class="card-discipline__number">02</span>
+              <h3 class="card-discipline__title">Grappling / JJB</h3>
+              <p class="card-discipline__text">
+                Soumissions, contrôles et transitions au sol, avec ou sans
+                kimono.
+              </p>
+              <span class="tag">Débutant → Avancé</span>
+            </li>
+            <li class="card-discipline card-discipline--boxe">
+              <span class="card-discipline__number">03</span>
+              <h3 class="card-discipline__title">Boxe anglaise</h3>
+              <p class="card-discipline__text">
+                Travail des poings, déplacements et esquives. Le socle de tout
+                combattant.
+              </p>
+              <span class="tag">Tous niveaux</span>
+            </li>
+            <li class="card-discipline card-discipline--muay-thai">
+              <span class="card-discipline__number">04</span>
+              <h3 class="card-discipline__title">Muay Thaï</h3>
+              <p class="card-discipline__text">
+                L'art des 8 membres : poings, pieds, coudes et genoux, clinch
+                inclus.
+              </p>
+              <span class="tag">Tous niveaux</span>
+            </li>
+            <li class="card-discipline card-discipline--lutte">
+              <span class="card-discipline__number">05</span>
+              <h3 class="card-discipline__title">Lutte</h3>
+              <p class="card-discipline__text">
+                Amenées au sol, sprawl et contrôle debout pour imposer ton
+                rythme.
+              </p>
+              <span class="tag">Intermédiaire</span>
+            </li>
+            <li class="card-discipline card-discipline--kids">
+              <span class="card-discipline__number">06</span>
+              <h3 class="card-discipline__title">Kids &amp; Ados</h3>
+              <p class="card-discipline__text">
+                Confiance, respect et discipline. Cours adaptés de 6 à 15 ans.
+              </p>
+              <span class="tag">6 – 15 ans</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ PARCOURS 3 ÉTAPES ============ -->
+      <section class="section section--alt steps-section">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__titles">
+              <p class="eyebrow">Comment commencer</p>
+              <h2 class="section__title">Ton premier cours en 3 étapes</h2>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__number">01</span>
+              <h3 class="step__title">Choisis ta discipline</h3>
+              <p class="step__text">
+                MMA, grappling, boxe, muay thaï… Pas besoin d'expérience, tous
+                nos cours débutants sont ouverts.
+              </p>
+            </li>
+            <li class="step">
+              <span class="step__number">02</span>
+              <h3 class="step__title">Trouve ton créneau</h3>
+              <p class="step__text">
+                Consulte le planning de la semaine et filtre par discipline ou
+                par niveau.
+              </p>
+            </li>
+            <li class="step step--highlight">
+              <span class="step__number">03</span>
+              <h3 class="step__title">Viens faire ton essai</h3>
+              <p class="step__text">
+                Réserve ton cours d'essai gratuit, apporte une tenue de sport et
+                une bouteille d'eau. On s'occupe du reste.
+              </p>
+            </li>
+          </ol>
+
+          <div class="steps-section__actions">
+            <a href="planning.html" class="btn btn--primary"
+              >Consulter le planning
+              <span class="btn__arrow" aria-hidden="true">→</span></a
+            >
+            <a href="#essai" class="btn btn--outline">Réserver mon essai</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ AUJOURD'HUI ============ -->
+      <section class="section today">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__titles">
+              <p class="eyebrow">Aujourd'hui · Mardi</p>
+              <h2 class="section__title">Les prochains cours</h2>
+            </div>
+            <a href="planning.html" class="link-arrow"
+              >Voir tout le planning →</a
+            >
+          </div>
+
+          <ul class="today__list">
+            <li class="slot slot--boxe">
+              <span class="slot__time">07:00 – 08:00</span>
+              <span class="slot__name">Boxe anglaise</span>
+              <span class="slot__info">Tous niveaux · Coach Inès</span>
+            </li>
+            <li class="slot slot--grappling">
+              <span class="slot__time">12:30 – 13:30</span>
+              <span class="slot__name">Grappling No-Gi</span>
+              <span class="slot__info">Tous niveaux · Coach Malik</span>
+            </li>
+            <li class="slot slot--kids">
+              <span class="slot__time">17:30 – 18:30</span>
+              <span class="slot__name">Kids 6–10 ans</span>
+              <span class="slot__info">Coach Inès</span>
+            </li>
+            <li class="slot slot--mma">
+              <span class="slot__time">18:30 – 19:30</span>
+              <span class="slot__name">MMA</span>
+              <span class="slot__info">Débutant · Coach Karim</span>
+            </li>
+            <li class="slot slot--muay-thai">
+              <span class="slot__time">19:30 – 21:00</span>
+              <span class="slot__name">Muay Thaï</span>
+              <span class="slot__info">Avancé · Coach Sofiane</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ TARIFS ============ -->
+      <section class="section section--alt pricing" id="tarifs">
+        <div class="container">
+          <div class="section__head">
+            <div class="section__titles">
+              <p class="eyebrow">Tarifs</p>
+              <h2 class="section__title">Sans engagement caché</h2>
+              <p class="section__text">
+                Tous les abonnements donnent accès aux cours de ta formule, au
+                tapis libre et aux vestiaires.
+              </p>
+            </div>
+          </div>
+
+          <ul class="pricing__grid">
+            <li class="plan">
+              <h3 class="plan__name">Découverte</h3>
+              <p class="plan__price">
+                <span class="plan__amount">0€</span>
+                <span class="plan__period">1 cours d'essai</span>
+              </p>
+              <ul class="plan__features">
+                <li class="plan__feature">Toutes disciplines</li>
+                <li class="plan__feature">Prêt de gants et protège-tibias</li>
+                <li class="plan__feature">Conseils d'un coach</li>
+              </ul>
+              <a href="#essai" class="btn btn--outline plan__btn"
+                >Réserver mon essai</a
+              >
+            </li>
+            <li class="plan plan--featured">
+              <span class="plan__badge">Le plus choisi</span>
+              <h3 class="plan__name">Illimité</h3>
+              <p class="plan__price">
+                <span class="plan__amount">69€</span>
+                <span class="plan__period">/ mois</span>
+              </p>
+              <ul class="plan__features">
+                <li class="plan__feature">Tous les cours adultes</li>
+                <li class="plan__feature">Tapis libre 7j/7</li>
+                <li class="plan__feature">Sparring encadré le samedi</li>
+                <li class="plan__feature">Accès compétition</li>
+              </ul>
+              <a href="#essai" class="btn btn--primary plan__btn"
+                >Je m'inscris
+                <span class="btn__arrow" aria-hidden="true">→</span></a
+              >
+            </li>
+            <li class="plan">
+              <h3 class="plan__name">Kids &amp; Ados</h3>
+              <p class="plan__price">
+                <span class="plan__amount">39€</span>
+                <span class="plan__period">/ mois</span>
+              </p>
+              <ul class="plan__features">
+                <li class="plan__feature">2 cours par semaine</li>
+                <li class="plan__feature">Passage de grades</li>
+                <li class="plan__feature">Stages vacances à tarif réduit</li>
+              </ul>
+              <a href="#essai" class="btn btn--outline plan__btn"
+                >Inscrire mon enfant</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ CTA FINAL ============ -->
+      <section class="cta-band" id="essai">
+        <div class="cta-band__inner container">
+          <div class="cta-band__content">
+            <h2 class="cta-band__title">Prêt à monter sur le tapis ?</h2>
+            <p class="cta-band__text">
+              Ton premier cours est offert. Sans engagement.
+            </p>
+          </div>
+          <a href="tel:+33123456789" class="btn btn--light"
+            >Réserver mon essai gratuit
+            <span class="btn__arrow" aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
     </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__cols">
+          <div class="footer__col footer__col--brand">
+            <a
+              href="index.html"
+              class="logo"
+              aria-label="Atch Academy — Accueil"
+            >
+              <img
+                src="logo.svg"
+                alt=""
+                class="logo__icon"
+                width="44"
+                height="44"
+              />
+              <span class="logo__text">
+                <span class="logo__name">Atch</span>
+                <span class="logo__sub">Academy</span>
+              </span>
+            </a>
+            <p class="footer__tagline">
+              MMA · Grappling · Boxe · Muay Thaï.<br />Du premier cours à la
+              compétition.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__title">Navigation</h3>
+            <ul class="footer__list">
+              <li><a href="index.html" class="footer__link">Accueil</a></li>
+              <li>
+                <a href="index.html#disciplines" class="footer__link"
+                  >Disciplines</a
+                >
+              </li>
+              <li><a href="planning.html" class="footer__link">Planning</a></li>
+              <li>
+                <a href="index.html#tarifs" class="footer__link">Tarifs</a>
+              </li>
+              <li><a href="#contact" class="footer__link">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__title">Horaires d'ouverture</h3>
+            <ul class="footer__list">
+              <li class="footer__text">Lun – Ven : 7h00 – 22h00</li>
+              <li class="footer__text">Samedi : 9h00 – 18h00</li>
+              <li class="footer__text">Dimanche : 10h00 – 13h00</li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__title">Contact</h3>
+            <address class="footer__address">
+              12 rue des Combattants<br />
+              75011 Paris<br />
+              <a href="tel:+33123456789" class="footer__link">01 23 45 67 89</a
+              ><br />
+              <a href="mailto:contact@atch-academy.fr" class="footer__link"
+                >contact@atch-academy.fr</a
+              >
+            </address>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2026 Atch Academy — Tous droits réservés</p>
+          <ul class="footer__socials">
+            <li><a href="#" class="footer__social">Instagram</a></li>
+            <li><a href="#" class="footer__social">TikTok</a></li>
+            <li><a href="#" class="footer__social">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
