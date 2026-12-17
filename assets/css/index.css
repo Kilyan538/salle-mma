@@ -1,51 +1,24 @@
 
-/* debut de mon css */
-.header__inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+
+.hero {
+  padding: 80px;
 }
-header {
-  padding: 10px 90px;
-}
-.nav__list {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-}
-body {
-  background-color: #121212;
-  color: white;
-}
-.logo {
-  display: flex;
-  gap: 10px;
-}
-.img__container{
-   width: 44px;
-height: 44px;
-}
-.logo__icon{
-object-fit: cover;
-}
-.logo__text {
-  line-height: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-/* text logo */
-.logo__name {
-  font-family: "Anton", sans-serif;
-  font-size: 30px;
-}
-/* academy */
-.logo__sub {
-  color: red;
+.eyebrow {
   font-family: "Barlow Condensed", sans-serif;
-  line-height: 100%;
-  letter-spacing: 0.1cm; /* ou par exemple 2px */
+  font-size: 16px;
+  color: red;
+  letter-spacing: 0.1cm;
+  padding-bottom: 60px;
 }
-.nav__list{
+.hero__title-line {
+  font-size: 60px;
+  font-family: "Anton", sans-serif;
 
 }
+
+.hero__title-line--accent{
+color: red;
+display: flex;
+columns: 10px;
+padding-top: 20px;}
+

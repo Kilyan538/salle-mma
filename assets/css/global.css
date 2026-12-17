@@ -130,7 +130,7 @@ table {
 /* barre des liens */
 .active{
  height: 3px; 
- width: 60%;
+ width: 5px;
  background-color: red;
 
 }
@@ -139,3 +139,79 @@ table {
   flex-direction: column;
   align-items: center;
 }
+
+
+
+/* debut de mon css */
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header {
+  padding: 10px 90px;
+  border-bottom: 1px solid #434040;
+  padding-bottom: 20px; /* espace entre le contenu et la bordure */
+  margin-bottom: 30px;
+  padding-top: 24px;
+}
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+body {
+  background-color: #121212;
+  color: white;
+}
+.logo {
+  display: flex;
+  gap: 10px;
+}
+.img__container {
+  width: 44px;
+  height: 44px;
+}
+.logo__icon {
+  object-fit: cover;
+}
+.logo__text {
+  line-height: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/* text logo */
+.logo__name {
+  font-family: "Anton", sans-serif;
+  font-size: 30px;
+}
+/* academy */
+.logo__sub {
+  color: red;
+  font-family: "Barlow Condensed", sans-serif;
+  line-height: 100%;
+  letter-spacing: 0.1cm; /* ou par exemple 2px */
+}
+.nav__list {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 20px;
+}
+.btn--primary {
+  font-family: "Barlow Condensed", sans-serif;
+  padding: 16px 40px;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  background-color: red;
+  /* line-height: 100%; */
+  font-size: 18px;
+  border-radius: 10px;
+}
+.nav__item:not(.link_active) {
+  color: gray;
+}
+.nav__item:not(.link_active):hover {
+  font-size: 25px;
+  color: white;
+  transition: all 0.3s ease-in-out;}
