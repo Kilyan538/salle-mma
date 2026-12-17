@@ -1,24 +1,93 @@
-
-
 .hero {
-  padding: 80px;
+  padding: 60px;
+
 }
 .eyebrow {
   font-family: "Barlow Condensed", sans-serif;
   font-size: 16px;
-  color: red;
+  color: whitesmoke;
   letter-spacing: 0.1cm;
-  padding-bottom: 60px;
+  /* padding-bottom: 10px; */
 }
 .hero__title-line {
   font-size: 60px;
   font-family: "Anton", sans-serif;
-
 }
 
-.hero__title-line--accent{
-color: red;
-display: flex;
-columns: 10px;
-padding-top: 20px;}
+.hero__title-line--accent {
+  color: red;
+  display: flex;
+  columns: 10px;
+}
+.parent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
 
+div .active.salle {
+  background-color: antiquewhite;
+}
+.hero__text {
+  color: gray;
+  padding-bottom: 30px;
+  display: inline-block;
+}
+
+.button_un {
+  font-family: "Barlow Condensed", sans-serif;
+  padding: 10px 60px;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  background-color: red;
+
+  font-size: 18px;
+}
+
+.button_deux {
+  font-family: "Barlow Condensed", sans-serif;
+  border: solid 1px;
+  display: flex;
+  align-items: center;
+  width: 200px;
+  justify-content: center;
+ 
+}
+.btn__arrow {
+  padding-left: 10px;
+}
+div .hero__actions {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid gray;
+  width: 700px;
+  overflow: hidden;
+}
+.stats{
+  display: flex;
+  padding-top: 10px;
+
+}
+.stats_item{
+
+  display: flex;
+
+}
+.stats__label{
+  padding: 60px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 16px;
+}
+.stats__number{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 40px;
+}
+.hero__visual{
+display: flex;
+justify-content: flex-end;
+}
+.hero__visual-logo{
+width: 300px; 
+}
