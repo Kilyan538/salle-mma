@@ -1,6 +1,6 @@
 .hero {
   padding: 60px;
-
+  
 }
 .eyebrow {
   font-family: "Barlow Condensed", sans-serif;
@@ -85,9 +85,48 @@ div .hero__actions {
   font-size: 40px;
 }
 .hero__visual{
+background-image: url("../img/coach.jpg");
+width: 30%;
 display: flex;
-justify-content: flex-end;
+align-items: flex-end;
+padding: 20px;
 }
 .hero__visual-logo{
 width: 300px; 
+
+}
+.hero__inner{
+  display: flex;
+  gap: 60px;
+ 
+}
+.hero__content{
+  width: 60%;
+}
+.hero__next{
+  background-color: rgb(27, 27, 27);
+  font-size: 12px;
+  padding: 10px;
+  letter-spacing: 0.2em;
+ font-family: "Barlow Condensed", sans-serif;
+}
+
+.hero__next-label{
+  color: red;
+   
+}
+.marquee__list{
+  display: flex;
+  justify-content: space-evenly;
+  background-color: red;
+  height: 80px;
+  align-items: center;
+  font-family: "Anton", sans-serif;
+  font-size: 25px;
+  justify-content: center;
+  gap: 40px;
+
+}
+.etoile{
+  color: black;
 }
